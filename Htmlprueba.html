@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <style>
+    /* Definimos el guion del parpadeo irregular */
+    @keyframes neon-fallido {
+        /* Encendido normal (0% a 48%) */
+        0%, 45% {
+            border-color: #bc13fe;
+            box-shadow: 0 0 10px #bc13fe, inset 0 0 5px #bc13fe;
+            opacity: 1;
+        }
+        /* PRIMER PARPADEO RÁPIDO (chispa) */
+        48% {
+            border-color: #ffffff; /* Brillo blanco intenso */
+            box-shadow: 0 0 20px #bc13fe, inset 0 0 15px #bc13fe;
+            opacity: 1;
+        }
+        /* APAGADO MOMENTÁNEO */
+        53% {
+            border-color: #6a0d91; /* Morado oscuro, casi apagado */
+            box-shadow: 0 0 0px; /* Sin brillo */
+            opacity: 0.3; /* Casi transparente */
+        }
+        /* SEGUNDO PARPADEO RÁPIDO (vuelve la luz) */
+        58% {
+            border-color: #ffffff;
+            box-shadow: 0 0 20px #bc13fe;
+            opacity: 1;
+        }
+        /* Encendido normal el resto del tiempo (52% a 100%) */
+        52%, 100% {
+            border-color: #bc13fe;
+            box-shadow: 0 0 10px #bc13fe, inset 0 0 5px #bc13fe;
+            opacity: 1;
+        }
+    }
+
+    /* Aplicamos la animación al cuadro */
+    .tarjeta-texto {
+        /* ... tus estilos de borde, padding, etc. ... */
+        
+        /* Usamos el nuevo nombre 'neon-fallido' */
+        /* Reducimos el tiempo a 0.8s para que el fallo sea rápido */
+        animation: neon-fallido 1s linear infinite !important;
+    }
+</style>
+
+
+    <meta onchange="UTF-8">
+    <title>pagina de practicas</title>
+    <link rel="stylesheet"
+    href="estilo.css">
+  </head>
+  <body>
+    <div class="tarjeta-texto">
+    <h1>hola pobres</h2>
+    <p>calvoooooo<br>maricaaaaaa</p>
+</div>
+<img src="foto1.jpg" alt="Imagen Ñemocorp" class="foto-principal">
+
+<style>
+.foto-principal:active {
+        /* scale(1.1) la agranda un 10% */
+        /* rotate(3deg) la inclina un poquito para que se vea más dinámica */
+        transform: scale(1.1) rotate(3deg);
+        
+        /* Opcional: que el brillo neón se vuelva más intenso al tocarla */
+        box-shadow: 0 0 30px #bc13fe;
+    }
+    .foto-principal {
+        display: block;
+        margin: 20px auto;   /* Centra la imagen */
+        width: 85%;          /* Se ajusta al ancho del celu */
+        max-width: 400px;    /* No se hace gigante en tablets */
+        border-radius: 20px; /* Bordes redondeados */
+        border: 3px solid #bc13fe; /* Borde neón para que combine */
+        
+        /* Un brillo que combine con tu cuadro parpadeante */
+        box-shadow: 0 0 15px rgba(188, 19, 254, 0.7); 
+        
+        /* Un pequeño efecto para que no se vea tan plana */
+        filter: brightness(1.1) contrast(1.1);
+    }
+</style>
+
+  </body>
+</html>

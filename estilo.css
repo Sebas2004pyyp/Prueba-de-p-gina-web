@@ -1,0 +1,43 @@
+p {
+    color: #6600FF; /* Un morado claro */
+    font-family: 'Courier New', Courier, monospace; /* Fuente tipo máquina de escribir */
+    font-size: 22px; /* Tamaño de la letra */
+}
+
+h1 {
+    color: #66CCFF; /* Fucsia chillón */
+    font-family: sans-serif; /* Una fuente limpia sin adornos */
+}
+body {
+    /* El nombre debe ser EXACTO al de tu archivo local */
+    background-image: url('fondo.jpg'); 
+
+    /* Estas líneas hacen que la imagen se vea profesional */
+    background-size: cover;      /* Estira la imagen para cubrir toda la pantalla */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat;/* Evita que la imagen se repita como mosaico */
+    background-attachment: fixed;/* Hace que el fondo se quede quieto al hacer scroll */
+}
+body {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('fondo.jpg');
+    background-size: cover;
+    /* ... el resto de propiedades */
+}
+.tarjeta-texto {
+    background-color: rgba(255, 255, 255, 0.1); /* Fondo blanco muy transparente */
+    border: 2px solid #bc13fe; /* Borde morado neón */
+    border-radius: 15px;      /* Esquinas redondeadas */
+    padding: 20px;            /* Espacio interno para que el texto respire */
+    margin: 20px;             /* Espacio por fuera del cuadro */
+    backdrop-filter: blur(5px); /* Efecto de vidrio esmerilado (opcional) */
+    color: white;             /* Color del texto */
+    box-shadow: 0 0 15px rgba(188, 19, 254, 0.5); /* Resplandor exterior */
+}
+
+}
+.foto-principal:active {
+    transform: scale(1.05) rotate(2deg);
+}
+
+
+
